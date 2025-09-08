@@ -1,0 +1,11 @@
+h1{
+    color:blueviolet;
+    padding:200px 100px 150px 250px; 
+    background-color: antiquewhite;
+    border:2px solid blue;
+    margin:25px 30px 4px 30px;
+}
+h2{
+    padding: 10px 250px;
+    border:15px solid red;
+}
